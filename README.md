@@ -4,7 +4,7 @@
 
 ---
 
-# LenovoLegion
+# FT3
 
 ### このプロジェクトの本体である辞書 (/ 内)
 - kana-jisyo
