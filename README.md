@@ -4,7 +4,7 @@
 
 ---
 
-# sneaker
+# html-css-class
 
 ### このプロジェクトの本体である辞書 (/ 内)
 - kana-jisyo
